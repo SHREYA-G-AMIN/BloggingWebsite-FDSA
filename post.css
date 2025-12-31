@@ -1,0 +1,127 @@
+body {
+  margin: 0;
+  font-family: 'Ubuntu Mono', monospace;
+  background-color: #fff0e6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.branding {
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  font-family: 'Montez', cursive;
+  font-size: 36px;
+}
+
+.tagline {
+  font-size: 18px;
+}
+
+.auth-buttons button {
+  background-color: #007bff;
+  color: white;
+  margin-left: 10px;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+}
+
+.back-btn {
+  background-color: #f0f0f0;
+  color: #333;
+  border: none;
+  padding: 10px 15px;
+  margin-bottom: 20px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.back-btn:hover {
+  background-color: #e0e0e0;
+}
+
+.post-container {
+  width: 60%;
+  margin: 40px auto;
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.post-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#editBtn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+#likeBtn {
+  margin-top: 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+#likeStatus {
+  margin-top: 10px;
+}
+
+#commentInput {
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px;
+  resize: vertical;
+}
+
+.comment-btn {
+  background-color: red;
+  color: white;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.comments-box {
+  margin-top: 20px;
+  background-color: #ccc;
+  padding: 10px;
+}
+
+.comments-box .comment {
+  background-color: white;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+#likeBtn {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.comment-btn {
+  background-color: hotpink;
+  color: white;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  cursor: pointer;
+}

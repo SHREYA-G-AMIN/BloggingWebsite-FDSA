@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Post</title>
+  <link rel="stylesheet" href="post.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="branding">
+      <div class="logo">ScriBBler</div>
+      <div class="tagline">Explore, Imagine, Create</div>
+    </div>
+    <div class="auth-buttons">
+      <button>Sign Up</button>
+      <button>Sign In</button>
+    </div>
+  </header>
+
+  <!-- Post Content -->
+  <main>
+    <button id="backBtn" class="back-btn">← Back to Posts</button>
+    <div class="post-container">
+      <div class="post-header">
+        <span class="author">Srishti Gupta</span>
+        <button id="editBtn">Edit <i class="fas fa-edit"></i></button>
+      </div>
+
+      <h2 id="postTitle">Everything you should know about ‘module’ & ‘require’ in Node.js</h2>
+      <p id="postText">
+        Node.js treats each JavaScript file as a separate module...
+      </p>
+
+      <button id="likeBtn"><i class="fas fa-thumbs-up"></i> Like</button>
+      <p id="likeStatus">Be the first one to like this!</p>
+
+      <textarea id="commentInput" placeholder="Leave a comment..."></textarea>
+      <button id="commentBtn" class="comment-btn">Comment</button>
+
+      <div id="allComments" class="comments-box"></div>
+    </div>
+  </main>
+
+  <script src="post.js"></script>
+</body>
+</html>

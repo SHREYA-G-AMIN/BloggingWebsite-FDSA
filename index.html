@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ScriBBler</title>
+  <link rel="stylesheet" href="index.css" />
+  <link rel="stylesheet" href="common.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    
+  <header>
+    <div class="branding">
+    <div class="logo">ScriBBler</div>
+    <div class="tagline">Explore, Imagine, Create</div>
+    </div>
+    <div class="auth-buttons">
+      <button id="signUpBtn">Sign Up</button>
+      <button id="signInBtn">Sign In</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="center-buttons">
+        <a href="postslist.html">
+      <button id="allPostsBtn">All Posts</button></a>
+      <button id="createPostBtn">Create Post</button>
+    </div>
+  </main>
+<!-- Sign Up Modal -->
+<div id="signUpModal" class="modal">
+  <div class="modal-content">
+    <span class="close" id="closeSignUp">&times;</span>
+    <h2>Get Started</h2>
+    <form id="signUpForm">
+      <label>Name</label>
+      <input type="text" placeholder="Enter your name" required />
+
+      <label>Username</label>
+      <input type="text" placeholder="Enter your username" required />
+
+      <label>Password</label>
+      <input type="password" placeholder="Enter your password" required />
+
+      <label>Confirm Password</label>
+      <input type="password" placeholder="Re-enter your password" required />
+
+      <button type="submit" class="green-btn">Sign Up</button>
+    </form>
+  </div>
+</div>
+<!-- Sign In Modal -->
+<div id="signInModal" class="modal">
+  <div class="modal-content">
+    <span class="close" id="closeSignIn">&times;</span>
+    <h2>Welcome Back!</h2>
+    <form id="signInForm">
+      <label>Username</label>
+      <input type="text" placeholder="Enter your username" required />
+
+      <label>Password</label>
+      <input type="password" placeholder="Enter your password" required />
+
+      <button type="submit" class="green-btn">Sign In</button>
+    </form>
+    <p class="switch-text">
+      Not a member? <a href="#" id="switchToSignUp">Sign Up</a>
+    </p>
+  </div>
+</div>
+<!-- Create Post Modal -->
+<div id="createPostModal" class="modal">
+  <div class="modal-content">
+    <span class="close" id="closeCreatePost">&times;</span>
+    <h2>Pen Your Post</h2>
+    <form id="createPostForm">
+      <label>Title</label>
+      <input type="text" placeholder="Enter title of your post" required />
+
+      <label>Contents</label>
+      <textarea placeholder="Enter the contents of your post" required></textarea>
+
+      <button type="submit" class="green-btn">Create</button>
+    </form>
+  </div>
+</div>
+
+  <!-- Modals will go here -->
+  <script src="index.js"></script>
+  <script src="common.js"></script>
+</body>
+</html>

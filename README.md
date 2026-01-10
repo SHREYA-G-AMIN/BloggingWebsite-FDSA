@@ -69,12 +69,16 @@ BloggingWebsite-FDSA/
    cd BloggingWebsite-FDSA
 3. Open index.html in your browser to start the app.
 
+---
+
 ##🎯 Purpose
 This project demonstrates front-end development skills including:
 Responsive UI design
 Modal implementation
 DOM manipulation with JavaScript
 User interaction features (likes, comments, editing posts)
+
+---
 
 ##📜 License
 This project is created for educational purposes as part of the Frontend Development Assignment (FDSA).

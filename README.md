@@ -66,8 +66,9 @@ BloggingWebsite-FDSA/
    ```bash
    git clone https://github.com/SHREYA-G-AMIN/BloggingWebsite-FDSA.git
 2. Navigate to the project folder:
+   ```
    cd BloggingWebsite-FDSA
-3. Open index.html in your browser to start the app.
+4. Open index.html in your browser to start the app.
 
 ---
 

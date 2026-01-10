@@ -72,6 +72,8 @@ BloggingWebsite-FDSA/
 ---
 
 ##🎯 Purpose
+
+
 This project demonstrates front-end development skills including:
 Responsive UI design
 Modal implementation
@@ -81,4 +83,6 @@ User interaction features (likes, comments, editing posts)
 ---
 
 ##📜 License
+
+
 This project is created for educational purposes as part of the Frontend Development Assignment (FDSA).

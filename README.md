@@ -40,59 +40,7 @@ Built using **HTML, CSS, and JavaScript**, this project focuses on responsive UI
 
 ## 📂 Project Structure
 
-BloggingWebsite-FDSA/
-│
-├── index.html # Homepage with ScriBBler branding
-├── html/
-│ ├── postslist.html # All posts page
-│ └── post.html # Individual post page
-├── styles/
-│ ├── common.css # Shared styles
-│ ├── postslist.css # Styles for posts list
-│ └── post.css # Styles for individual post page
-├── scripts/
-│ ├── common.js # Shared JavaScript logic
-│ ├── postslist.js # JavaScript for posts list page
-│ └── post.js # JavaScript for individual post page
-└── images/ # Backgrounds and assets
-
-Copy code
-👉 Do NOT remove those triple backticks
-👉 Do NOT add extra spaces or emojis inside the tree
-
-🔥 Why your version looked terrible
-You pasted it without a code block
-
-GitHub tried to render it as normal text
-
-Special characters like │ ├── broke the layout
-
-Markdown rule (important 👇):
-
-Folder structures ALWAYS go inside code blocks
-
-🧠 After committing, how to check it looks perfect
-Open your repo on GitHub
-
-Go to README.md
-
-Click Preview
-
-You should see a clean tree layout, aligned properly
-
-If it still looks off:
-
-Make sure:
-
-Backticks are three (```), not two
-
-Opening and closing backticks are on separate lines
-
-✨ Pro tip (optional, but clean)
-If you want it even cleaner, you can remove comments:
-
-markdown
-Copy code
+```
 BloggingWebsite-FDSA/
 ├── index.html
 ├── html/
@@ -107,6 +55,8 @@ BloggingWebsite-FDSA/
 │   ├── postslist.js
 │   └── post.js
 └── images/
+
+```
 
 ---
 

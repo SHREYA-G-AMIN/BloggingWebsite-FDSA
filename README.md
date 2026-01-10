@@ -71,7 +71,7 @@ BloggingWebsite-FDSA/
 
 ---
 
-##🎯 Purpose
+## 🎯 Purpose
 
 
 This project demonstrates front-end development skills including:
@@ -82,7 +82,7 @@ User interaction features (likes, comments, editing posts)
 
 ---
 
-##📜 License
+## 📜 License
 
 
 This project is created for educational purposes as part of the Frontend Development Assignment (FDSA).
